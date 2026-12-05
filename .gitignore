@@ -1,0 +1,30 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables and API Keys
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Generated PDF Reports
+*.pdf
+
+# Temporary Files
+.DS_Store
+Thumbs.db
+
+# Testing Files
+test_gemini.py
+test_pdf.py

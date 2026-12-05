@@ -1,0 +1,12 @@
+
+streamlit
+pandas
+numpy
+plotly
+openpyxl
+google-genai
+sqlalchemy
+python-dotenv
+kaleido
+reportlab
+tabulate
