@@ -10,16 +10,19 @@ AI Data Analyst Copilot is designed to simplify the data analysis workflow. User
 
 ## Application Screenshots
 
-### 1. Home Dashboard
+### 1. Complete Application Overview
+![Application Overview](screenshots/app_dashboard.png)
+
+### 2. Home Dashboard
 ![Home Dashboard](screenshots/home_dashboard.png)
 
-### 2. Interactive Dashboard
+### 3. Interactive Dashboard
 ![Interactive Dashboard](screenshots/interactive_dashboard.png)
 
-### 3. AI Agent
+### 4. AI Agent
 ![AI Agent](screenshots/ai_agent.png)
 
-### 4. Business Insights
+### 5. Business Insights
 ![Business Insights](screenshots/business_insights.png)
 
 - **Dataset Upload:** Upload CSV and Excel files.
